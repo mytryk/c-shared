@@ -1,0 +1,14 @@
+{
+  "name": "claude-ai-shared-memory",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "shared-memory",
+      // Підстав id, який видасть `npx wrangler d1 create shared-memory`
+      "database_id": "REPLACE_WITH_DATABASE_ID"
+    }
+  ]
+}

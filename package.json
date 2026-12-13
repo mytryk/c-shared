@@ -1,0 +1,21 @@
+{
+  "name": "shared-memory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init:local": "wrangler d1 execute shared-memory --local --file=schema.sql",
+    "db:init": "wrangler d1 execute shared-memory --remote --file=schema.sql"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1",
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "typescript": "^7.0.2"
+  }
+}
